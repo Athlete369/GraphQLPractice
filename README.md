@@ -1,0 +1,2 @@
+# GraphQLPractice
+Experimenting with GraphQL
